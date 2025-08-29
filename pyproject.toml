@@ -1,0 +1,18 @@
+[project]
+name = "medical-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.2",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.32",
+    "langchain-pinecone>=0.2.11",
+    "pypdf>=6.0.0",
+    "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.1.0",
+    "torch>=2.8.0",
+]
